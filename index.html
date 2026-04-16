@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>rootsy — platforma B2B</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav-wrap">
+      <a class="brand" href="#" aria-label="rootsy">
+        <span class="brand-mark">✶</span>
+        <span class="brand-text">rootsy</span>
+      </a>
+
+      <nav class="nav nav--guest" data-nav="guest" aria-label="Menu niezalogowanego użytkownika">
+        <a href="#">Zaloguj</a>
+        <a href="#">Zarejestruj</a>
+        <a href="#">FAQ</a>
+        <details>
+          <summary>Pomoc</summary>
+          <a href="#">Poproś o kontakt</a>
+          <a href="#">Zadzwoń</a>
+          <a href="#">Napisz</a>
+        </details>
+      </nav>
+
+      <nav class="nav nav--auth hidden" data-nav="auth" aria-label="Menu zalogowanego użytkownika">
+        <details>
+          <summary>Moje konto</summary>
+          <a href="#">O mnie</a>
+          <a href="#">Ustawienia</a>
+          <a href="#">Wyloguj</a>
+        </details>
+        <a href="#">Wiadomości</a>
+        <a href="#">Połączenia</a>
+        <a href="#">Kontrahenci</a>
+        <details>
+          <summary>Pulpit</summary>
+          <a href="#">Moje oferty (Edytuj: dodaj/usuń)</a>
+          <a href="#">Moje zapotrzebowanie (Dodaj/usuń)</a>
+        </details>
+      </nav>
+
+      <button id="stateToggle" class="state-toggle" type="button">Przełącz: widok po zalogowaniu</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <p class="eyebrow">Strona główna</p>
+      <h1>PLATFORMA B2B ŁĄCZĄCA DOSTAWCÓW Z ODBIORCAMI I ODBIORCÓW Z DOSTAWCAMI</h1>
+      <p class="lead">Nowy wymiar kontaktów biznesowych — szybkie i precyzyjne łączenie firm bez zbędnych komunikatów i rozpraszaczy.</p>
+      <a class="cta" href="#konto">ZAŁÓŻ KONTO!</a>
+
+      <ul class="benefits">
+        <li>Nowy wymiar kontaktów biznesowych</li>
+        <li>Prowadząc biznes oferujesz i potrzebujesz</li>
+        <li>Ogranicz czas na szukanie kontrahentów</li>
+        <li>Dopasuj, wybieraj, nawiązuj współpracę</li>
+        <li>Bez zbędnych komunikatów i rozpraszaczy</li>
+      </ul>
+    </section>
+
+    <section class="how-it-works container">
+      <h2>Jak to działa</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Firma A</h3>
+          <p>✅ Oferuję: gres hurtowo</p>
+          <p>❗ Potrzebuję: odbiorców, firm wykończeniowych</p>
+        </article>
+        <article class="card">
+          <h3>Firma B</h3>
+          <p>✅ Oferuję: usługi wykończeniowe</p>
+          <p>❗ Potrzebuję: gres</p>
+        </article>
+      </div>
+      <p class="algo">Algorytm generuje „korzeń współpracy” – użytkownicy widzą się nawzajem.</p>
+    </section>
+
+    <section class="matching container">
+      <h2>TWOI DOSTAWCY I KLIENCI W JEDNYM MIEJSCU!</h2>
+      <ul>
+        <li>Jeśli oferujesz coś, czego ktoś potrzebuje – pojawia się połączenie.</li>
+        <li>Jeśli potrzebujesz czegoś, co ktoś oferuje – pojawia się połączenie.</li>
+        <li>Jeśli oferty/potrzeby są komplementarne – pojawia się dopasowanie i opcja kontaktu.</li>
+      </ul>
+    </section>
+
+    <section class="minimum container">
+      <h2>Minimum klikania, maksimum działania</h2>
+      <p>Zamiast ogłoszeń:</p>
+      <ul>
+        <li>⛔ Nie piszesz opisu</li>
+        <li>✅ Zaznaczasz z listy lub wpisujesz 2–3 słowa</li>
+        <li>✅ Oferuję / Potrzebuję – gotowe</li>
+      </ul>
+      <p>System sam zrobi resztę.</p>
+    </section>
+
+    <section class="selectize-section container" id="konto">
+      <h2>Dopasowanie branżowe</h2>
+      <label for="industryMain">Wybierz branżę (globalnie):</label>
+      <select id="industryMain" class="selectize"></select>
+
+      <div class="columns">
+        <div>
+          <h3>Lewa kolumna — Oferuję</h3>
+          <select id="offerSelect" class="selectize" multiple></select>
+        </div>
+        <div>
+          <h3>Prawa kolumna — Potrzebuję</h3>
+          <select id="needSelect" class="selectize" multiple></select>
+        </div>
+      </div>
+
+      <form class="signup" action="#" method="post">
+        <label for="mail">Podaj e-mail</label>
+        <input id="mail" type="email" placeholder="twoj@firma.pl" required />
+        <button type="submit">Utwórz konto</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <a href="#">Kontakt</a>
+      <a href="#">Polityka prywatności</a>
+      <a href="#">RODO</a>
+      <a href="#">BLOG</a>
+      <a href="#" aria-label="Facebook">FB</a>
+      <a href="#" aria-label="LinkedIn">LI</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
